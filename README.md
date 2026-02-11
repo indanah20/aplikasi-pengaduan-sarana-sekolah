@@ -5,17 +5,22 @@ Aplikasi berbasis web yang dirancang untuk memfasilitasi siswa dalam melaporkan 
 ## 📋 Fitur Utama
 
 ### 1. Halaman Login (Multi-Level)
+<img width="1365" height="688" alt="image" src="https://github.com/user-attachments/assets/2edd09ed-2056-4655-808f-903d7f7bc9b5" />
 
 - Autentikasi untuk dua level pengguna: **Admin** dan **Siswa**.
 - Desain antarmuka modern dengan gaya _Glassmorphism_.
 
 ### 2. Panel Siswa (Pelapor)
+<img width="1365" height="686" alt="image" src="https://github.com/user-attachments/assets/0e5f67ca-665d-4b96-a674-cb5da3d9c68d" />
 
 - **Buat Pengaduan:** Form untuk mengirim aspirasi dengan detail kategori (Fasilitas, Kebersihan, Keamanan, Lainnya), lokasi, dan keterangan masalah.
 - **Riwayat Laporan:** Melihat daftar laporan yang telah dikirim beserta status pengerjaan dan feedback dari admin.
 - **Status Real-time:** Mengetahui apakah laporan sedang "Menunggu", "Sedang Diproses", atau "Selesai".
 
 ### 3. Panel Admin (Pengelola)
+<img width="1365" height="685" alt="image" src="https://github.com/user-attachments/assets/7a832583-60a1-4899-a170-0b0277715f81" />
+<br>
+<img width="1365" height="685" alt="image" src="https://github.com/user-attachments/assets/dff55847-39be-4679-8e25-2e04a189c0bc" />
 
 - **Dashboard Laporan:** Melihat seluruh laporan yang masuk dari siswa.
 - **Manajemen Status:** Mengubah status laporan (Sedang Diproses / Selesai).
@@ -153,4 +158,4 @@ $koneksi = mysqli_connect("127.0.0.1", "root", "PASSWORD_ANDA", "pengaduan");
 
 ---
 
-**© 2026 Aplikasi Pengaduan Sekolah - SMK RPL**
+**© 2026 Aplikasi Pengaduan Sekolah L**
